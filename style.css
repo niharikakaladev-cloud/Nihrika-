@@ -1,0 +1,6 @@
+body{margin:0;font-family:Arial,sans-serif;background:#f3f4f6;color:#111}
+.app{max-width:430px;margin:0 auto;padding:24px}
+h1{text-align:center}.card{background:white;padding:22px;border-radius:16px;margin:18px 0;font-size:24px}
+input,button{width:100%;box-sizing:border-box;padding:14px;margin:7px 0;border-radius:10px;border:1px solid #ccc;font-size:16px}
+button{background:#111;color:white;border:0;font-weight:700}.hidden{display:none}
+#loginMsg,#rewardMsg{min-height:22px}
